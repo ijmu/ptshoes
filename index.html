@@ -17,6 +17,12 @@
   <meta property="og:url" content="https://ptshoes.us.ci/" />
   <meta property="og:image" content="https://ptshoes.us.ci/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PT Shoes | Unbranded Footwear &amp; Bag Selection" />
+  <meta name="twitter:description" content="Ask for current photos, available sizes, a quote, and destination-specific shipping before you decide." />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <!-- ptshoes-opt-20261209: mobile conversion, 44px touch targets, inquiry template, first-party local stats -->
+  <link rel="preload" as="image" href="./assets/shoes/court-low-white.svg" fetchpriority="high" />
   <link rel="stylesheet" href="./styles.css" />
   <script type="application/ld+json">
   {
@@ -86,11 +92,23 @@
             <span lang="zh-CN">告诉 Andy 你的款式需求、常穿尺码和收货地区。决定下单前，先获取当前实拍、可选规格、报价和预计配送信息。</span>
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="https://t.me/web3liuge" target="_blank" rel="noopener" data-inquiry="PT-CATALOG">
+            <a class="btn btn-primary" href="https://t.me/web3liuge" target="_blank" rel="noopener" data-inquiry="PT-CATALOG" data-track="hero_telegram">
               <span lang="en">Message @web3liuge</span><span lang="zh-CN">联系 @web3liuge</span>
             </a>
-            <button class="btn btn-secondary" type="button" data-copy-whatsapp>
+            <button class="btn btn-secondary" type="button" data-copy-whatsapp data-track="hero_whatsapp">
               <span lang="en">Copy WhatsApp ID: btc188</span><span lang="zh-CN">复制 WhatsApp ID：btc188</span>
+            </button>
+            <a class="browse-link" href="#catalog"><span lang="en">Browse styles first ↓</span><span lang="zh-CN">先看款式 ↓</span></a>
+          </div>
+          <div class="inquiry-template">
+            <strong><span lang="en">Fastest inquiry — send these 3 things:</span><span lang="zh-CN">最快询价——发这 3 样：</span></strong>
+            <div class="template-chips">
+              <span><span lang="en">1 · Reference code</span><span lang="zh-CN">1 · 参考编号</span></span>
+              <span><span lang="en">2 · Usual size</span><span lang="zh-CN">2 · 常穿尺码</span></span>
+              <span><span lang="en">3 · Destination</span><span lang="zh-CN">3 · 收货地区</span></span>
+            </div>
+            <button class="btn btn-secondary btn-small" type="button" data-copy-template>
+              <span lang="en">Copy inquiry template</span><span lang="zh-CN">复制询价模板</span>
             </button>
           </div>
           <ul class="proof-list">
@@ -100,7 +118,7 @@
           </ul>
         </div>
         <div class="hero-visual" aria-label="Unbranded sneaker style illustration">
-          <img src="./assets/shoes/court-low-white.svg" alt="Illustration of an unbranded white low-top sneaker" width="420" height="300" />
+          <img src="./assets/shoes/court-low-white.svg" alt="Illustration of an unbranded white low-top sneaker" width="420" height="300" fetchpriority="high" />
           <div class="visual-note">
             <span lang="en"><strong>Style reference only.</strong> Ask for current real-item photos, options, and availability.</span>
             <span lang="zh-CN"><strong>仅作款式参考。</strong>请联系获取当前商品实拍、可选规格和库存情况。</span>
@@ -248,6 +266,8 @@
     <button class="btn btn-secondary" type="button" data-copy-whatsapp><span lang="en">Copy WhatsApp ID</span><span lang="zh-CN">复制 WhatsApp ID</span></button>
   </div>
 
+  <div class="copy-toast" role="status" aria-live="polite" data-copy-toast></div>
+  <!-- Analytics placeholder: first-party local counters only (localStorage "pt-stats", see site.js). No third-party tracking is loaded; wire a privacy-respecting endpoint here only if server-side stats are approved. -->
   <script src="./site.js" defer></script>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
