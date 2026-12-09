@@ -20,7 +20,9 @@ The site is deployed on Vercel. Pushes to `main` auto-deploy to production, so c
 
 ## Analytics
 
-First-party local counters only: `site.js` keeps pageview / inquiry / copy counts in the visitor's own `localStorage` (`pt-stats`, readable via `window.__ptStats`). Nothing is sent to a server and no third-party tracking script is loaded. If server-side stats are ever approved, wire a privacy-respecting endpoint at the placeholder comment in `index.html` and update the privacy copy in the same change.
+First-party counters only, no third-party tracking. `site.js` keeps counts in the visitor's own `localStorage` (`pt-stats`, readable via `window.__ptStats`) and beacons three inquiry events — `cta_click` (inquiry CTA), `copy_id` (WhatsApp ID / template copy), `card_click` (numbered card click) — to the first-party `/api/track` function. The beacon carries only the event name. `GET /api/track` returns the current aggregate plus copy rate (copy_id / cta_click); the durable record is the structured `pt_track` log lines in Vercel logs (export for weekly reporting).
+
+Catalog freshness: `index.html` shows 目录更新于 (catalog updated date). Run `python3 checks/check_catalog_freshness.py` — it alarms when the date is over 35 days old. Only move the date when the catalog really changed.
 
 ## Pre-deploy checks
 
