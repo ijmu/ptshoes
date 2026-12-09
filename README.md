@@ -18,6 +18,10 @@ Bilingual static landing page for unbranded footwear and bag style selection.
 
 The site is deployed on Vercel. Pushes to `main` auto-deploy to production, so changes should be reviewed through a pull request first.
 
+## Analytics
+
+First-party local counters only: `site.js` keeps pageview / inquiry / copy counts in the visitor's own `localStorage` (`pt-stats`, readable via `window.__ptStats`). Nothing is sent to a server and no third-party tracking script is loaded. If server-side stats are ever approved, wire a privacy-respecting endpoint at the placeholder comment in `index.html` and update the privacy copy in the same change.
+
 ## Pre-deploy checks
 
 1. Search for invalid or old contacts: `wa.me`, `andylbd`, and `btc188` used as a URL.
