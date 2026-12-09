@@ -135,12 +135,20 @@
       </div>
     </section>
 
+    <section id="before-enquire" class="section">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow"><span lang="en">Before you enquire</span><span lang="zh-CN">询价前先看</span></p><h2><span lang="en">Three answers before you message.</span><span lang="zh-CN">联系前先了解这三问。</span></h2></div>
+        <div class="faq" data-faq-core-slot></div>
+      </div>
+    </section>
+
     <section id="catalog" class="section">
       <div class="wrap">
         <div class="section-head">
           <p class="eyebrow"><span lang="en">Style preview</span><span lang="zh-CN">款式预览</span></p>
           <h2><span lang="en">Start with a reference, then ask what is available.</span><span lang="zh-CN">先选参考款，再确认当前可选商品。</span></h2>
           <p><span lang="en">These illustrations are not live inventory. Use the reference code when you message us; current photos, prices, sizes, and colors are confirmed in chat.</span><span lang="zh-CN">以下插画并非实时库存。咨询时请发送参考编号，当前实拍、价格、尺码和颜色以聊天确认结果为准。</span></p>
+          <p class="catalog-updated"><span lang="en">Catalog updated <time datetime="2026-12-10">2026-12-10</time></span><span lang="zh-CN">目录更新于 <time datetime="2026-12-10">2026-12-10</time></span></p>
         </div>
         <div class="filters" aria-label="Filter style references">
           <button class="filter is-active" type="button" data-filter="all" aria-pressed="true"><span lang="en">All</span><span lang="zh-CN">全部</span></button>
@@ -236,9 +244,7 @@
       <div class="wrap">
         <div class="section-head"><p class="eyebrow"><span lang="en">FAQ</span><span lang="zh-CN">常见问题</span></p><h2><span lang="en">Straight answers before you message.</span><span lang="zh-CN">联系前先了解这些问题。</span></h2></div>
         <div class="faq">
-          <details><summary><span lang="en">Are the pictures live inventory photos?</span><span lang="zh-CN">页面图片是实时库存实拍吗？</span></summary><p><span lang="en">No. The page uses original illustrations as style references. Ask for current item-specific photos and availability before ordering.</span><span lang="zh-CN">不是。页面使用原创插画作为款式参考。下单前请索取具体商品当前实拍并确认库存。</span></p></details>
-          <details><summary><span lang="en">Are these branded products?</span><span lang="zh-CN">这些是品牌商品吗？</span></summary><p><span lang="en">No. This page presents unbranded styles and does not claim affiliation with or authorization from any third-party brand.</span><span lang="zh-CN">不是。本页仅展示无品牌款式，不声称与任何第三方品牌存在关联或授权关系。</span></p></details>
-          <details><summary><span lang="en">How do I get a quote?</span><span lang="zh-CN">如何获取报价？</span></summary><p><span lang="en">Send the reference code, your usual size, and destination through Telegram. Ask for current photos, available options, price, shipping, and estimated timing.</span><span lang="zh-CN">通过 Telegram 发送参考编号、常穿尺码和收货地区，并索取当前实拍、可选规格、价格、运费和预计时效。</span></p></details>
+          <div data-faq-core-slot></div>
           <details><summary><span lang="en">Why is the WhatsApp button copy-only?</span><span lang="zh-CN">为什么 WhatsApp 只能复制 ID？</span></summary><p><span lang="en">The available contact is an ID rather than an international phone number, so the site does not create an invalid click-to-chat link. Copy <strong>btc188</strong> and search for it in WhatsApp.</span><span lang="zh-CN">目前提供的是 ID，而不是国际格式手机号，因此本站不会生成无效的点击聊天链接。请复制 <strong>btc188</strong> 后在 WhatsApp 中搜索。</span></p></details>
         </div>
       </div>
@@ -267,7 +273,12 @@
   </div>
 
   <div class="copy-toast" role="status" aria-live="polite" data-copy-toast></div>
-  <!-- Analytics placeholder: first-party local counters only (localStorage "pt-stats", see site.js). No third-party tracking is loaded; wire a privacy-respecting endpoint here only if server-side stats are approved. -->
+<template id="faq-core">
+          <details><summary><span lang="en">How do I get a quote?</span><span lang="zh-CN">如何获取报价？</span></summary><p><span lang="en">Send the reference code, your usual size, and destination through Telegram. Ask for current photos, available options, price, shipping, and estimated timing.</span><span lang="zh-CN">通过 Telegram 发送参考编号、常穿尺码和收货地区，并索取当前实拍、可选规格、价格、运费和预计时效。</span></p></details>
+          <details><summary><span lang="en">Are these branded products?</span><span lang="zh-CN">这些是品牌商品吗？</span></summary><p><span lang="en">No. This page presents unbranded styles and does not claim affiliation with or authorization from any third-party brand.</span><span lang="zh-CN">不是。本页仅展示无品牌款式，不声称与任何第三方品牌存在关联或授权关系。</span></p></details>
+          <details><summary><span lang="en">Are the pictures live inventory photos?</span><span lang="zh-CN">页面图片是实时库存实拍吗？</span></summary><p><span lang="en">No. The page uses original illustrations as style references. Ask for current item-specific photos and availability before ordering.</span><span lang="zh-CN">不是。页面使用原创插画作为款式参考。下单前请索取具体商品当前实拍并确认库存。</span></p></details>
+        </template>
+  <!-- Analytics: first-party counters (localStorage "pt-stats" + /api/track beacon, see site.js). No third-party tracking. -->
   <script src="./site.js" defer></script>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>

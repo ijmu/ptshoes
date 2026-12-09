@@ -227,3 +227,6 @@ section[id] { scroll-margin-top: 92px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+.catalog-updated { font-size: 13px; color: var(--muted, #6b7280); margin-top: 8px; }
+.faq [data-faq-core-slot] { display: contents; }
